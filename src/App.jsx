@@ -1,5 +1,5 @@
 import React from 'react';
-import { HashRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from './pages/Home';
 import Login from './pages/Login';
@@ -13,8 +13,7 @@ import NotFound from './pages/NotFound';
 import { AuthProvider } from './context/AuthContext';
 import ProtectedRoute from './components/ProtectedRoute';
 
-// Using HashRouter for GitHub Pages compatibility
-// Routes will use /#/ prefix (e.g. /#/dashboard, /#/login)
+// Using BrowserRouter — Vercel handles SPA rewrites natively
 export default function App() {
   return (
     <AuthProvider>
